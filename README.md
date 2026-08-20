@@ -16,7 +16,7 @@ In the first course, I explored the fundamentals of cybersecurity and gained an 
 * Core skills required in cybersecurity
 * The evolution and history of cybersecurity
 * Common **cybersecurity threats, risks, and vulnerabilities**
-* The **CIA Triad** — Confidentiality, Integrity, and Availability
+* The **CIA Triad**:  Confidentiality, Integrity, and Availability
 * **CISSP's 8 security domains**
 * Security frameworks and controls
 * Cybersecurity ethics and professional responsibilities
@@ -26,7 +26,8 @@ In the first course, I explored the fundamentals of cybersecurity and gained an 
 
 This course gave me a clear picture of the cybersecurity field and helped me understand the fundamentals before moving toward more practical security concepts.
 
-<img width="1366" height="646" alt="completing the course cyber security" src="https://github.com/user-attachments/assets/fe8a7392-9fa7-4964-916b-eddfef6a4a8f" />
+<img width="1650" height="1275" alt="Certificate_page" src="https://github.com/user-attachments/assets/2c3c5db1-7032-41ba-a55a-e82849c5c1ea" />
+
 
 
 ## Course 2 — Play It Safe: Manage Security Risks
